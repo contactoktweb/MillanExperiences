@@ -2,7 +2,8 @@ import type { SeedPost } from "../types"
 
 export const privateChefGuide: SeedPost = {
   slug: "private-chef-cartagena-guide",
-  image: "/millan/private-chef-hero.webp",
+  // Photo by @ninjason: https://unsplash.com/photos/-eKZLpj7U0E
+  image: "https://images.unsplash.com/photo-1572715376701-98568319fd0b?w=2400",
   publishedAt: "2026-12-26",
   updatedAt: "2026-12-26",
   keywords: [
@@ -27,7 +28,7 @@ export const privateChefGuide: SeedPost = {
       metaDescription:
         "What a private chef in Cartagena includes, menu ideas with Caribbean dishes, what shapes the price and the questions to ask before you book.",
       category: "Food & Nightlife",
-      imageAlt: "Private chef plating a dish on a seaside terrace in Cartagena, Colombia",
+      imageAlt: "Chef finishing a plated dish by hand",
       takeaways: [
         "A private chef in Cartagena can cook at your villa, on a private island, aboard a yacht or at any venue with a suitable kitchen setup.",
         "With Millan Experiences, the service covers the custom menu, fresh ingredients, table setup, service staff and full kitchen cleanup.",
@@ -180,7 +181,7 @@ export const privateChefGuide: SeedPost = {
       metaDescription:
         "Qué incluye un chef privado en Cartagena, ideas de menú con cocina del Caribe, de qué depende el precio y qué preguntar antes de reservar.",
       category: "Gastronomía y vida nocturna",
-      imageAlt: "Chef privado sirviendo un plato en una terraza frente al mar en Cartagena, Colombia",
+      imageAlt: "Chef dando el toque final a un plato",
       takeaways: [
         "Un chef privado en Cartagena puede cocinar en tu villa, en una isla privada, a bordo de un yate o en cualquier lugar con una cocina adecuada.",
         "Con Millan Experiences, el servicio cubre el menú a tu medida, los ingredientes frescos, el montaje de la mesa, el personal de servicio y la limpieza de la cocina.",

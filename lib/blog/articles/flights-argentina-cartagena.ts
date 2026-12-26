@@ -3,7 +3,7 @@ import type { SeedPost } from "../types"
 // Flight facts checked on 2026-12-26 (Aerolíneas Argentinas newsroom).
 export const flightsArgentinaCartagena: SeedPost = {
   slug: "direct-flights-buenos-aires-cartagena",
-  image: "/millan/rosario-islands.png",
+  image: "/millan/blog-catamaran-bay.webp",
   publishedAt: "2026-12-26",
   updatedAt: "2026-12-26",
   keywords: [
@@ -27,7 +27,7 @@ export const flightsArgentinaCartagena: SeedPost = {
       metaDescription:
         "Aerolíneas Argentinas flies nonstop from Buenos Aires (AEP) to Cartagena from January 1 to March 29, 2027. Days, times and a one-week plan.",
       category: "Travel Planning",
-      imageAlt: "Turquoise water at the Rosario Islands near Cartagena, Colombia",
+      imageAlt: "Catamaran anchored in calm turquoise water off a green coastline",
       takeaways: [
         "Aerolíneas Argentinas operates nonstop flights between Buenos Aires Aeroparque (AEP) and Cartagena (CTG) from January 1 to March 29, 2027.",
         "There are five flights a week: Monday, Thursday, Friday, Saturday and Sunday.",
@@ -124,7 +124,7 @@ export const flightsArgentinaCartagena: SeedPost = {
       metaDescription:
         "Aerolíneas Argentinas vuela directo de Buenos Aires (AEP) a Cartagena de Indias del 1 de enero al 29 de marzo de 2027. Días, horarios y plan.",
       category: "Planificación de viaje",
-      imageAlt: "Agua turquesa en las Islas del Rosario, cerca de Cartagena, Colombia",
+      imageAlt: "Catamarán anclado en agua turquesa y tranquila frente a una costa verde",
       takeaways: [
         "Aerolíneas Argentinas opera vuelos sin escalas entre Aeroparque (AEP) y Cartagena de Indias (CTG) del 1 de enero al 29 de marzo de 2027.",
         "Son cinco vuelos por semana: lunes, jueves, viernes, sábados y domingos.",

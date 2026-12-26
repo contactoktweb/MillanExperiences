@@ -4,6 +4,7 @@
 
 ### Modificado
 - `lib/blog/cover-photos.ts`: las portadas generadas con IA de las guías de restaurantes y de vida nocturna se reemplazan por fotos reales de Unsplash (licencia de uso comercial). Si se sube otra portada en Sanity, gana la de Sanity.
+- El encabezado del blog y las demás portadas que parecían de IA también usan fotos reales: propias de Millan (islas, yates, vuelos desde Buenos Aires, hotel o villa) o de Unsplash. No cambian las páginas de servicios, que siguen con sus imágenes.
 
 ## [2026-12-26] - Guías de vuelos directos y viajes de incentivo
 

@@ -34,6 +34,10 @@ const LOCAL_OG_IMAGES = new Set([
   "corporate-hero",
   "cartagena-night",
   "rosario-islands",
+  "blog-catamaran-bay",
+  "blog-yacht-anchored",
+  "private-island-banner",
+  "hilda-img-5",
 ])
 
 export type Locale = "en" | "es"

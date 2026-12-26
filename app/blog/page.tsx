@@ -9,6 +9,9 @@ import { PostCard } from "@/components/blog/post-card"
 import { getAllPosts } from "@/lib/blog"
 import { SITE_NAME, SITE_URL, absoluteUrl, breadcrumbJsonLd, buildMetadata, getLocale, localizedPath, ogImageUrl } from "@/lib/seo"
 
+// Photo by @nacio1966: https://unsplash.com/photos/vPrjlBDKlXA
+const HERO_IMAGE = "https://images.unsplash.com/photo-1729866515900-513ec1b967e6?w=2400"
+
 const copy = {
   en: {
     title: "Luxury Travel Guides to Cartagena & the Colombian Caribbean",
@@ -19,7 +22,7 @@ const copy = {
     intro:
       "Insider knowledge from our concierge team in Cartagena — where to go, when to travel and how to experience Colombia's coast with privacy and ease.",
     latest: "Latest guides",
-    heroAlt: "Colonial street in Cartagena, Colombia",
+    heroAlt: "Colourful colonial street with flowers in Cartagena, Colombia",
     ctaTitle: "Ready to turn inspiration into a plan?",
     ctaText: "Tell us how you imagine your trip and our concierge will design every detail around you.",
     ctaLabel: "Start planning",
@@ -34,7 +37,7 @@ const copy = {
     intro:
       "Conocimiento local de nuestro equipo de concierge en Cartagena: a dónde ir, cuándo viajar y cómo vivir la costa colombiana con privacidad y tranquilidad.",
     latest: "Últimas guías",
-    heroAlt: "Calle colonial en Cartagena, Colombia",
+    heroAlt: "Calle colonial colorida con flores en Cartagena, Colombia",
     ctaTitle: "¿Listo para convertir la inspiración en un plan?",
     ctaText: "Cuéntanos cómo imaginas tu viaje y nuestro concierge diseñará cada detalle a tu medida.",
     ctaLabel: "Comenzar a planear",
@@ -50,7 +53,7 @@ export async function generateMetadata(): Promise<Metadata> {
     description: t.description,
     path: "/blog",
     locale,
-    image: "/millan/cartagena-street.png",
+    image: HERO_IMAGE,
     imageAlt: t.heroAlt,
   })
 }
@@ -89,7 +92,7 @@ export default async function BlogIndexPage() {
         <section className="relative flex min-h-[70svh] items-end overflow-hidden bg-[var(--color-deep-sea)] pt-32 pb-20 md:pb-28">
           <div className="absolute inset-0">
             <Image
-              src="/millan/cartagena-street.png"
+              src={HERO_IMAGE}
               alt={t.heroAlt}
               fill
               priority

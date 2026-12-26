@@ -2,7 +2,8 @@ import type { SeedPost } from "../types"
 
 export const incentiveTravelGuide: SeedPost = {
   slug: "incentive-travel-cartagena-guide",
-  image: "/millan/corporate-hero.webp",
+  // Photo by @antenna: https://unsplash.com/photos/ZDN-G1xBWHY
+  image: "https://images.unsplash.com/photo-1515169067868-5387ec356754?w=2400",
   publishedAt: "2026-12-26",
   updatedAt: "2026-12-26",
   keywords: [
@@ -27,7 +28,7 @@ export const incentiveTravelGuide: SeedPost = {
       metaDescription:
         "Plan an incentive trip to Cartagena, Colombia: a 4-day sample program, direct flights, budget factors and questions to ask your local partner.",
       category: "Groups & Celebrations",
-      imageAlt: "Corporate group at a sunset cocktail on a rooftop in Cartagena, Colombia",
+      imageAlt: "Colleagues talking at an evening reception beside a candlelit table",
       takeaways: [
         "An incentive trip is a reward for reaching a goal. It should feel like a privilege, not like a conference with a beach.",
         "Cartagena combines a historic centre, private islands and strong gastronomy within short distances, which suits programs of three or four nights.",
@@ -155,7 +156,7 @@ export const incentiveTravelGuide: SeedPost = {
       metaDescription:
         "Planea un viaje de incentivo en Cartagena: programa de 4 días, vuelos directos, de qué depende el presupuesto y qué preguntar a tu aliado local.",
       category: "Grupos y celebraciones",
-      imageAlt: "Grupo de empresa en un cóctel al atardecer en una terraza de Cartagena, Colombia",
+      imageAlt: "Colegas conversando en una recepción nocturna junto a una mesa con velas",
       takeaways: [
         "Un viaje de incentivo premia una meta cumplida. Debe sentirse como un privilegio, no como un congreso con playa.",
         "Cartagena reúne centro histórico, islas privadas y buena gastronomía a corta distancia, ideal para programas de tres o cuatro noches.",
