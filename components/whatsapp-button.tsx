@@ -2,6 +2,8 @@
 
 import { useEffect, useState } from "react"
 import { cn } from "@/lib/utils"
+import { contact } from "@/lib/site-data"
+import { addPageMessage } from "@/lib/whatsapp"
 
 export function WhatsAppButton({ whatsappUrl }: { whatsappUrl?: string }) {
   const [isVisible, setIsVisible] = useState(false)
@@ -20,14 +22,13 @@ export function WhatsAppButton({ whatsappUrl }: { whatsappUrl?: string }) {
     return () => window.removeEventListener("scroll", toggleVisibility)
   }, [])
 
-  const defaultPhoneNumber = "573107102651"
-  const defaultMessage = "Hello, I would like more information."
-  const finalWhatsappUrl = whatsappUrl || `https://wa.me/${defaultPhoneNumber}?text=${encodeURIComponent(defaultMessage)}`
-
+  const baseUrl = whatsappUrl || contact.whatsapp
 
   return (
     <a
-      href={finalWhatsappUrl}
+      href={baseUrl}
+      data-whatsapp={baseUrl}
+      onClick={addPageMessage}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat on WhatsApp"

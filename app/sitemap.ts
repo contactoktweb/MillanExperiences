@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next"
 import { client } from "@/sanity/lib/client"
 import { getAllPosts } from "@/lib/blog"
-import { REDIRECTED_SLUGS, SITE_URL, encodePath } from "@/lib/seo"
+import { REDIRECTED_SLUGS, SITE_URL, absoluteUrl, encodePath } from "@/lib/seo"
 
 export const revalidate = 3600
 
@@ -34,7 +34,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: post.updatedAt,
       changeFrequency: "monthly" as const,
       priority: 0.7,
-      images: [url(post.image)],
+      images: [absoluteUrl(post.image)],
     })),
   ]
 

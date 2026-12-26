@@ -5,6 +5,7 @@ import Image from "next/image"
 import { ArrowRight, Check, MessageCircle, Loader2 } from "lucide-react"
 import { contact } from "@/lib/site-data"
 import { cn } from "@/lib/utils"
+import { addPageMessage } from "@/lib/whatsapp"
 
 const translations = {
   en: {
@@ -426,6 +427,8 @@ export function ContactSectionClient({ whatsappUrl, locale = "en" }: { whatsappU
 
           <a
             href={whatsappUrl || contact.whatsapp}
+            data-whatsapp={whatsappUrl || contact.whatsapp}
+            onClick={addPageMessage}
             target="_blank"
             rel="noopener noreferrer"
             className="mt-10 inline-flex items-center gap-2 font-sans text-xs font-light tracking-[0.06em] text-[var(--color-crystal-water)] hover:text-[var(--color-sand)]"

@@ -1,5 +1,15 @@
 # Changelog AI
 
+## [2026-12-26] - Plan de mejora mensual: títulos para clics, guía de chef privado y WhatsApp con contexto
+
+### Agregado
+- `lib/seo-overrides.ts`: títulos y descripciones EN/ES de las páginas comerciales y de la guía de clima según las búsquedas reales de Search Console. Tienen prioridad sobre el SEO de Sanity; para volver al texto de Sanity se borra la entrada.
+- `lib/blog/articles/`: artículos publicados desde el repositorio, junto a los de Sanity (si el slug existe en Sanity, gana Sanity). Primer artículo: guía de chef privado en Cartagena.
+- `lib/whatsapp.ts`: el botón de WhatsApp abre con un mensaje que nombra la página de origen.
+
+### Corregido
+- `sitemap.xml`: las imágenes del blog alojadas en Sanity salían con una URL inválida (dominio duplicado).
+
 ## [2026-10-25] - Auditoría SEO/GEO EN/ES de todo el sitio
 
 ### Corregido
