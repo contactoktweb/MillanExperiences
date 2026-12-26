@@ -3,7 +3,8 @@ import type { SeedPost } from "../types"
 // Flight facts checked on 2026-12-26 (United press release and launch coverage).
 export const flightsUsCartagena: SeedPost = {
   slug: "direct-flights-houston-washington-cartagena",
-  image: "/millan/cartagena-night.png",
+  // Photo by @josefuentes: https://unsplash.com/photos/mCSGTRHYflE
+  image: "https://images.unsplash.com/photo-1656130727374-e99edc2b8ba4?w=2400",
   publishedAt: "2026-12-26",
   updatedAt: "2026-12-26",
   keywords: [
@@ -27,7 +28,7 @@ export const flightsUsCartagena: SeedPost = {
       metaDescription:
         "United flies nonstop to Cartagena from Houston (IAH) and Washington (IAD) four days a week. See the days, flight times and a long weekend plan.",
       category: "Travel Planning",
-      imageAlt: "Candlelit dinner on a balcony above a colonial street in Cartagena, Colombia",
+      imageAlt: "Colonial balconies and the cathedral tower in Cartagena, Colombia",
       takeaways: [
         "United Airlines has flown nonstop to Cartagena (CTG) from Houston Intercontinental (IAH) and Washington Dulles (IAD) since December 17, 2026.",
         "Each city has four flights a week, on Tuesday, Thursday, Saturday and Sunday, in both directions.",
@@ -138,7 +139,7 @@ export const flightsUsCartagena: SeedPost = {
       metaDescription:
         "United vuela sin escalas a Cartagena desde Houston (IAH) y Washington (IAD) cuatro días por semana. Días, duración y plan de fin de semana.",
       category: "Planificación de viaje",
-      imageAlt: "Cena a la luz de las velas en un balcón sobre una calle colonial de Cartagena, Colombia",
+      imageAlt: "Balcones coloniales y la torre de la catedral en Cartagena, Colombia",
       takeaways: [
         "United Airlines vuela sin escalas a Cartagena (CTG) desde Houston Intercontinental (IAH) y Washington Dulles (IAD) desde el 17 de diciembre de 2026.",
         "Cada ciudad tiene cuatro vuelos por semana, los martes, jueves, sábados y domingos, en ambos sentidos.",
