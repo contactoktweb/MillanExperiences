@@ -1,5 +1,10 @@
 # Changelog AI
 
+## [2026-12-26] - Fotos reales en las portadas de restaurantes y vida nocturna
+
+### Modificado
+- `lib/blog/cover-photos.ts`: las portadas generadas con IA de las guías de restaurantes y de vida nocturna se reemplazan por fotos reales de Unsplash (licencia de uso comercial). Si se sube otra portada en Sanity, gana la de Sanity.
+
 ## [2026-12-26] - Guías de vuelos directos y viajes de incentivo
 
 ### Agregado

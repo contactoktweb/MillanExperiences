@@ -55,6 +55,9 @@ export function ogImageUrl(src?: string | null): string {
     if (src.includes("fm=jpg")) return src // already sized (see getSiteShareImage)
     return `${src.split("?")[0]}?w=${OG_WIDTH}&h=${OG_HEIGHT}&fit=crop&fm=jpg&q=80`
   }
+  if (src.startsWith("https://images.unsplash.com/")) {
+    return `${src.split("?")[0]}?w=${OG_WIDTH}&h=${OG_HEIGHT}&fit=crop&fm=jpg&q=80`
+  }
   if (src.startsWith("/og/")) return src
   const name = src.match(/^\/millan\/([^/]+)\.(?:webp|png|jpe?g)$/)?.[1]
   if (name && LOCAL_OG_IMAGES.has(name)) return `/og/${name}.jpg`

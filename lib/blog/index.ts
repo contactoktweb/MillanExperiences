@@ -5,6 +5,7 @@ import type { BlogPost, BlogPostContent, Locale, SeedPost } from "./types"
 import { blockPlainText, seedToPortableText } from "./portable-text"
 import { seedPosts } from "./seed"
 import { articles } from "./articles"
+import { withCoverPhoto } from "./cover-photos"
 
 export type { BlogPost, BlogPostContent, Locale, PortableTextNode } from "./types"
 export { headingId } from "./portable-text"
@@ -88,7 +89,7 @@ export const getAllPosts = cache(async (): Promise<BlogPost[]> => {
   posts.push(...articles.filter((a) => !slugs.has(a.slug)).map((a) => ({ ...fromSeed(a, 0), featured: false })))
 
   // Featured first, then newest first.
-  return posts.sort(
+  return posts.map(withCoverPhoto).sort(
     (a, b) => Number(b.featured) - Number(a.featured) || b.publishedAt.localeCompare(a.publishedAt),
   )
 })
