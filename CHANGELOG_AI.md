@@ -1,5 +1,10 @@
 # Changelog AI
 
+## [2026-12-26] - Guías de vuelos directos y viajes de incentivo
+
+### Agregado
+- Tres guías EN/ES en `lib/blog/articles/`: vuelos directos desde Houston y Washington (United), desde Buenos Aires (Aerolíneas Argentinas, del 1 de enero al 29 de marzo de 2027) y viajes de incentivo en Cartagena. Datos de vuelos revisados el 26 de diciembre de 2026: actualizarlos si cambian las rutas y al terminar la temporada de Buenos Aires.
+
 ## [2026-12-26] - Plan de mejora mensual: títulos para clics, guía de chef privado y WhatsApp con contexto
 
 ### Agregado

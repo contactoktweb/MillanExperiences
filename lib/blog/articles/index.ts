@@ -1,4 +1,7 @@
 import type { SeedPost } from "../types"
+import { flightsArgentinaCartagena } from "./flights-argentina-cartagena"
+import { flightsUsCartagena } from "./flights-us-cartagena"
+import { incentiveTravelGuide } from "./incentive-travel-guide"
 import { privateChefGuide } from "./private-chef-guide"
 
 /*
@@ -6,4 +9,9 @@ import { privateChefGuide } from "./private-chef-guide"
   they are deployed, alongside the posts managed in Sanity. If a post with the
   same slug is later created in Sanity, that version replaces this one.
 */
-export const articles: SeedPost[] = [privateChefGuide]
+export const articles: SeedPost[] = [
+  incentiveTravelGuide,
+  flightsUsCartagena,
+  flightsArgentinaCartagena,
+  privateChefGuide,
+]
