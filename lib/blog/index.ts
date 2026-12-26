@@ -4,6 +4,7 @@ import { blogPostsQuery } from "@/sanity/lib/queries"
 import type { BlogPost, BlogPostContent, Locale, SeedPost } from "./types"
 import { blockPlainText, seedToPortableText } from "./portable-text"
 import { seedPosts } from "./seed"
+import { articles } from "./articles"
 
 export type { BlogPost, BlogPostContent, Locale, PortableTextNode } from "./types"
 export { headingId } from "./portable-text"
@@ -81,6 +82,10 @@ export const getAllPosts = cache(async (): Promise<BlogPost[]> => {
     console.error("[blog] Could not load posts from Sanity", error)
   }
   if (posts.length === 0) posts = seedPosts.map(fromSeed)
+
+  // Articles published from the repository. A Sanity post with the same slug wins.
+  const slugs = new Set(posts.map((p) => p.slug))
+  posts.push(...articles.filter((a) => !slugs.has(a.slug)).map((a) => ({ ...fromSeed(a, 0), featured: false })))
 
   // Featured first, then newest first.
   return posts.sort(

@@ -10,6 +10,7 @@ import type { Metadata } from "next"
 import { cookies } from "next/headers"
 import { cache } from "react"
 import { contact } from "@/lib/site-data"
+import { seoOverrides } from "@/lib/seo-overrides"
 import { client } from "@/sanity/lib/client"
 import { urlFor } from "@/sanity/lib/image"
 import { globalConfigQuery } from "@/sanity/lib/queries"
@@ -29,6 +30,7 @@ const LOCAL_OG_IMAGES = new Set([
   "yachts-hero",
   "wed-hero",
   "bachelor-hero",
+  "private-chef-hero",
 ])
 
 export type Locale = "en" | "es"
@@ -128,13 +130,14 @@ export async function buildMetadata({
   keywords,
   noIndex,
 }: BuildMetadataInput): Promise<Metadata> {
-  const clean = cleanTitle(title)
+  const override = seoOverrides[path]?.[locale]
+  const clean = cleanTitle(override?.title || title)
   // Keep SERP titles short: drop the brand suffix when it would push past ~65 chars.
   const withBrand = `${clean} — ${SITE_NAME}`
   const fullTitle = !clean ? SITE_NAME : withBrand.length > 65 ? clean : withBrand
   const siteImage = image ? null : await getSiteShareImage()
   const ogImage = absoluteUrl(ogImageUrl(image || siteImage?.url))
-  const desc = fitDescription(description, locale)
+  const desc = fitDescription(override?.description || description, locale)
   const url = localizedPath(path, locale)
   const alt = imageAlt || siteImage?.alt || clean || SITE_NAME
 
