@@ -36,6 +36,7 @@ const LOCAL_OG_IMAGES = new Set([
   "rosario-islands",
   "blog-catamaran-bay",
   "blog-yacht-anchored",
+  "blog-yacht-mangrove",
   "private-island-banner",
   "hilda-img-5",
 ])
