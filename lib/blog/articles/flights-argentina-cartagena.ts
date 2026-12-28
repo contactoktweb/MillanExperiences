@@ -5,7 +5,7 @@ export const flightsArgentinaCartagena: SeedPost = {
   slug: "direct-flights-buenos-aires-cartagena",
   image: "/millan/blog-catamaran-bay.webp",
   publishedAt: "2026-12-26",
-  updatedAt: "2026-12-26",
+  updatedAt: "2026-12-28",
   keywords: [
     "vuelos directos a Cartagena desde Buenos Aires",
     "Aerolíneas Argentinas Cartagena de Indias",
@@ -77,6 +77,10 @@ export const flightsArgentinaCartagena: SeedPost = {
             "**Day 7:** back to the city, lunch without a clock and the evening flight home.",
           ],
         },
+        {
+          type: "p",
+          text: "For the full version, with money, plugs and festivals, see our [seven-day itinerary from Argentina](/blog/cartagena-itinerary-from-argentina).",
+        },
         { type: "h2", id: "where-to-stay", text: "Where to stay" },
         {
           type: "p",
@@ -85,7 +89,7 @@ export const flightsArgentinaCartagena: SeedPost = {
         { type: "h2", id: "documents", text: "Documents" },
         {
           type: "p",
-          text: "Argentine citizens [can visit Colombia as tourists without a visa](https://colombia.travel/es/informacion-practica/visa-y-embajadas), usually for up to 90 days. Check with the airline which travel document you should carry. You must also complete [Check-Mig](https://apps.migracioncolombia.gov.co/pre-registro/en), the free online form from Colombia's migration authority, within the 72 hours before each flight.",
+          text: "Argentine citizens [can visit Colombia as tourists without a visa](https://colombia.travel/es/informacion-practica/visa-y-embajadas), usually for up to 90 days. You can enter with a valid physical DNI or a passport; the digital DNI is not accepted. You must also complete [Check-Mig](https://apps.migracioncolombia.gov.co/pre-registro/en), the free online form from Colombia's migration authority, within the 72 hours before each flight.",
         },
       ],
       faqs: [
@@ -174,6 +178,10 @@ export const flightsArgentinaCartagena: SeedPost = {
             "**Día 7:** regreso a la ciudad, almuerzo sin reloj y vuelo en la noche.",
           ],
         },
+        {
+          type: "p",
+          text: "La versión completa, con dinero, enchufes y festivales, está en nuestro [itinerario de 7 días desde Argentina](/blog/cartagena-itinerary-from-argentina).",
+        },
         { type: "h2", id: "donde-alojarse", text: "Dónde alojarse" },
         {
           type: "p",
@@ -182,7 +190,7 @@ export const flightsArgentinaCartagena: SeedPost = {
         { type: "h2", id: "documentos", text: "Documentos" },
         {
           type: "p",
-          text: "Los argentinos [pueden entrar a Colombia como turistas sin visa](https://colombia.travel/es/informacion-practica/visa-y-embajadas), por lo general hasta por 90 días. Pregunta a la aerolínea qué documento de viaje debes llevar. También hay que llenar el [Check-Mig](https://apps.migracioncolombia.gov.co/pre-registro), el formulario gratuito de Migración Colombia, dentro de las 72 horas anteriores a cada vuelo.",
+          text: "Los argentinos [pueden entrar a Colombia como turistas sin visa](https://colombia.travel/es/informacion-practica/visa-y-embajadas), por lo general hasta por 90 días. Puedes entrar con DNI físico vigente o con pasaporte; el DNI digital no sirve. También hay que llenar el [Check-Mig](https://apps.migracioncolombia.gov.co/pre-registro), el formulario gratuito de Migración Colombia, dentro de las 72 horas anteriores a cada vuelo.",
         },
       ],
       faqs: [

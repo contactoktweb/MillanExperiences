@@ -1,5 +1,10 @@
 # Changelog AI
 
+## [2026-12-28] - Itinerario de 7 días desde Argentina
+
+### Agregado
+- `lib/blog/articles/argentina-one-week.ts`: guía EN/ES con plan día por día, documentos, dinero, enchufes y festivales de enero a marzo de 2027. Portada: foto propia de Millan. La guía de vuelos desde Buenos Aires la enlaza y aclara que se puede entrar con DNI físico.
+
 ## [2026-12-26] - Fotos reales en las portadas de restaurantes y vida nocturna
 
 ### Modificado
