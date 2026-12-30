@@ -1,5 +1,10 @@
 # Changelog AI
 
+## [2026-12-30] - Preguntas frecuentes en grupos corporativos
+
+### Agregado
+- `lib/page-faqs.ts`: preguntas frecuentes EN/ES para `/corporate-groups` (viajes de incentivo, retiros y team building), visibles en la página y como JSON-LD `FAQPage`. Si algún día se cargan preguntas en Sanity (`seoFaq`), ganan las de Sanity.
+
 ## [2026-12-28] - Itinerario de 7 días desde Argentina
 
 ### Agregado

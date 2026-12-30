@@ -5,13 +5,16 @@ import { SiteHeader } from "@/components/site-header"
 import { SiteFooter } from "@/components/site-footer"
 import { ContactSection } from "@/components/home/contact-section"
 import { Cta } from "@/components/cta"
+import { FaqAccordion } from "@/components/faq-accordion"
+import type { PageFaq } from "@/lib/page-faqs"
 
 interface EventPageProps {
   content: any;
   locale: string;
+  faq?: PageFaq;
 }
 
-export function EventPageComponent({ content, locale }: EventPageProps) {
+export function EventPageComponent({ content, locale, faq }: EventPageProps) {
   const { hero, quoteSection, experienceSteps, whyMillan, addons, possibilities } = content
 
   return (
@@ -193,6 +196,17 @@ export function EventPageComponent({ content, locale }: EventPageProps) {
               </div>
             </div>
           </section>
+        )}
+
+        {/* FAQ */}
+        {faq && (
+          <FaqAccordion
+            title={faq.title}
+            description={faq.description}
+            eyebrow={locale === 'es' ? 'PREGUNTAS FRECUENTES' : 'FREQUENTLY ASKED QUESTIONS'}
+            questions={faq.questions}
+            cta={faq.cta}
+          />
         )}
 
         {/* CONTACT SECTION */}
