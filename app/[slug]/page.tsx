@@ -7,6 +7,7 @@ import { ListingPageComponent } from "@/components/pages/listing-page"
 import { EventPageComponent } from "@/components/pages/event-page"
 import { JsonLd } from "@/components/json-ld"
 import { breadcrumbJsonLd, buildMetadata, faqJsonLd, itemListJsonLd } from "@/lib/seo"
+import { pageFaqs } from "@/lib/page-faqs"
 
 // Note: In a real implementation you would fetch all listing and event slugs
 export async function generateStaticParams() {
@@ -69,6 +70,10 @@ export default async function DynamicSlugPage({
     notFound()
   }
 
+  const faq = content.seoFaq?.questions?.length
+    ? content.seoFaq
+    : pageFaqs[p.slug]?.[locale === "es" ? "es" : "en"]
+
   const pageName = content.hero?.title || content.hero?.headline || content.seo?.title || p.slug
   const structuredData = (
     <JsonLd
@@ -77,7 +82,7 @@ export default async function DynamicSlugPage({
           { name: locale === "es" ? "Inicio" : "Home", path: "/" },
           { name: pageName, path: `/${p.slug}` },
         ]),
-        faqJsonLd(content.seoFaq?.questions),
+        faqJsonLd(faq?.questions),
         itemListJsonLd(
           pageName,
           (data.properties || [])
@@ -100,7 +105,7 @@ export default async function DynamicSlugPage({
   if (data._type === 'eventPage') {
     return (
       <>
-        <EventPageComponent content={content} locale={locale} />
+        <EventPageComponent content={content} locale={locale} faq={faq} />
         {structuredData}
       </>
     )
