@@ -66,7 +66,7 @@ export const argentinaOneWeek: SeedPost = {
         { type: "h3", text: "Days 5 and 6: sleep on an island" },
         {
           type: "p",
-          text: "Pack a small bag and spend two nights on a [private island](/private-islands). When the day visitors leave, the sea is yours. It is the part of the trip that couples and families tend to remember best.",
+          text: "Pack a small bag and spend two nights on a [private island](/private-islands). When the day visitors leave, the sea is yours. It is the part of the trip that couples and families tend to remember best. If you are not sure about staying, [compare a day trip with an overnight stay](/blog/private-island-cartagena-day-or-overnight).",
         },
         { type: "h3", text: "Day 7: the last lunch" },
         {
@@ -198,7 +198,7 @@ export const argentinaOneWeek: SeedPost = {
         { type: "h3", text: "Días 5 y 6: dormir en una isla" },
         {
           type: "p",
-          text: "Arma un bolso pequeño y pasa dos noches en una [isla privada](/private-islands). Cuando se van los visitantes del día, el mar queda para ustedes. Suele ser la parte del viaje que más recuerdan las parejas y las familias.",
+          text: "Arma un bolso pequeño y pasa dos noches en una [isla privada](/private-islands). Cuando se van los visitantes del día, el mar queda para ustedes. Suele ser la parte del viaje que más recuerdan las parejas y las familias. Si dudas entre ir por el día o quedarte, [compara pasadía y estadía](/blog/private-island-cartagena-day-or-overnight).",
         },
         { type: "h3", text: "Día 7: el último almuerzo" },
         {

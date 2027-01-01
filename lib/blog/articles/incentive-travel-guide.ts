@@ -55,7 +55,7 @@ export const incentiveTravelGuide: SeedPost = {
           type: "ul",
           items: [
             "**Short distances:** the airport, the Walled City and the marinas are close together, so the group spends less time on a bus.",
-            "**Contrast in one trip:** a colonial city at night and a [private island](/private-islands) the next morning.",
+            "**Contrast in one trip:** a colonial city at night and a [private island](/private-islands) the next morning, [for the day or overnight](/blog/private-island-cartagena-day-or-overnight).",
             "**Room for different sizes:** the city's [Convention & Visitors Bureau](https://www.cartagenacvb.com/en/why-cartagena/incentives) lists more than 15,000 hotel rooms, four convention centres and boutique hotels that can be booked in full.",
             "**Venues with character:** fortresses, former convents, courtyards and rooftops.",
             "**Warm all year:** temperatures barely change, though rain and wind do. Check the [weather by month](/blog/best-time-to-visit-cartagena) before fixing dates.",
@@ -183,7 +183,7 @@ export const incentiveTravelGuide: SeedPost = {
           type: "ul",
           items: [
             "**Distancias cortas:** el aeropuerto, la Ciudad Amurallada y las marinas están cerca, así que el grupo pasa menos tiempo en un bus.",
-            "**Contraste en un mismo viaje:** una ciudad colonial de noche y una [isla privada](/private-islands) a la mañana siguiente.",
+            "**Contraste en un mismo viaje:** una ciudad colonial de noche y una [isla privada](/private-islands) a la mañana siguiente, [por el día o con estadía](/blog/private-island-cartagena-day-or-overnight).",
             "**Espacio para distintos tamaños:** el [Buró de Convenciones de Cartagena](https://www.cartagenacvb.com/en/why-cartagena/incentives) reporta más de 15.000 habitaciones, cuatro centros de convenciones y hoteles boutique que se pueden reservar completos.",
             "**Lugares con carácter:** fortalezas, antiguos conventos, patios y terrazas.",
             "**Calor todo el año:** la temperatura casi no cambia, pero la lluvia y la brisa sí. Revisa el [clima mes a mes](/blog/best-time-to-visit-cartagena) antes de fijar fechas.",
