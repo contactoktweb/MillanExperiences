@@ -1,5 +1,10 @@
 # Changelog AI
 
+## [2027-01-01] - Guía de isla privada: pasadía o estadía
+
+### Agregado
+- `lib/blog/articles/private-island-day-or-stay.ts`: guía EN/ES que compara el pasadía con la estadía, con capacidades de las islas, de qué depende el precio y preguntas antes de reservar. Portada: foto propia de Isla Mambo.
+
 ## [2026-12-30] - Preguntas frecuentes en grupos corporativos
 
 ### Agregado
