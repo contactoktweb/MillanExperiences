@@ -35,6 +35,7 @@ const LOCAL_OG_IMAGES = new Set([
   "cartagena-night",
   "rosario-islands",
   "blog-catamaran-bay",
+  "blog-isla-mambo",
   "blog-yacht-anchored",
   "blog-yacht-mangrove",
   "private-island-banner",

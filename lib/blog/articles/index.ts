@@ -4,6 +4,7 @@ import { flightsArgentinaCartagena } from "./flights-argentina-cartagena"
 import { flightsUsCartagena } from "./flights-us-cartagena"
 import { incentiveTravelGuide } from "./incentive-travel-guide"
 import { privateChefGuide } from "./private-chef-guide"
+import { privateIslandDayOrStay } from "./private-island-day-or-stay"
 
 /*
   Articles published from the repository: they appear on the blog as soon as
@@ -11,6 +12,7 @@ import { privateChefGuide } from "./private-chef-guide"
   same slug is later created in Sanity, that version replaces this one.
 */
 export const articles: SeedPost[] = [
+  privateIslandDayOrStay,
   argentinaOneWeek,
   incentiveTravelGuide,
   flightsUsCartagena,
